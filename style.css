@@ -1,0 +1,80 @@
+.electronic{
+    display: flex;
+    min-height: 100px;
+    height: 250px;
+    max-height: 150px;
+    overflow: scroll;
+}
+.mobile{
+    background-color: aqua;
+}
+.tablet{
+    background-color: azure;
+}
+.height-25{
+    background-color: blue;
+    height: 25%;
+}
+.height-50{
+    background-color: blueviolet;
+    height: 50%;
+}
+.height-75{
+    background-color: brown;
+    height: 75%;
+}
+.height-100{
+    background-color: chocolate;
+    height: 100%;
+}
+
+
+
+
+
+
+.hello{
+    background-color: bisque;
+    color: blue;
+    margin: 10%,5%,15%,20%;
+}
+
+
+
+
+
+h1{
+    color: blue;
+    text-decoration: underline double red 2px;
+    text-indent: 15%;
+}
+#hello{
+    color: brown;
+}
+#para-1{
+    text-indent: 15%;
+    background-color: aquamarine;
+    margin-left: 10%;
+}
+#para-2{
+    padding-left: 50%;
+    background-color: beige;
+    text-transform: capitalize;
+    word-spacing: 15%;
+}
+.bold{
+    font-weight: 900;
+}
+.underline{
+    text-decoration: underline;
+}
+/* unvisited link */
+a:link{
+    color: brown;
+}
+a:visited{
+    color: chartreuse;
+}
+a:active{
+    color: burlywood;
+}
